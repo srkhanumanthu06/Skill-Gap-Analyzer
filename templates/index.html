@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeAI - Smart Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <style>
+        /* Select2 Customization to match theme */
+        .select2-container--default .select2-selection--single {
+            background-color: var(--input-bg) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
+            border-radius: 8px !important;
+            height: 50px !important;
+            display: flex !important;
+            align-items: center !important;
+        }
+
+        .select2-container--default .select2-selection--single .select2-selection__rendered {
+            color: var(--text-color) !important;
+            padding-left: 15px !important;
+            font-size: 1rem !important;
+        }
+
+        .select2-container--default .select2-selection--single .select2-selection__arrow {
+            height: 48px !important;
+            right: 10px !important;
+        }
+
+        .select2-dropdown {
+            background-color: var(--card-bg) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
+            color: var(--text-color) !important;
+        }
+
+        .select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+            background-color: var(--primary-color) !important;
+            color: white !important;
+        }
+
+        .select2-results__option {
+            padding: 10px 15px !important;
+        }
+
+        .select2-search__field {
+            background-color: var(--bg-color) !important;
+            color: var(--text-color) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
+            border-radius: 4px !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container" style="position: relative;">
+            <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <h1>Smart Resume Analyzer</h1>
+            <p class="subtitle">Optimize your resume for the ATS and land your dream job.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div id="upload-section" class="upload-card">
+            <h2 style="margin-bottom: 2rem;">Upload Your Resume</h2>
+
+            <form id="analyze-form">
+                <select id="role-select" name="role" required>
+                    <option value="" disabled selected>Select Target Role</option>
+                    <!-- Roles populated via JS -->
+                </select>
+
+                <div id="custom-role-inputs" style="display: none; margin-top: 1rem;">
+                    <input type="text" name="custom_role_name" placeholder="Enter Role Name (e.g., DevOps Engineer)"
+                        style="width: 100%; padding: 0.8rem; margin-bottom: 0.5rem; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--text-light); border-radius: 8px;">
+                    <textarea name="custom_skills"
+                        placeholder="Enter required skills, separated by commas (e.g., Python, AWS, Docker)" rows="3"
+                        style="width: 100%; padding: 0.8rem; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--text-light); border-radius: 8px; font-family: inherit;"></textarea>
+                </div>
+
+                <div class="upload-area" id="drop-zone">
+                    <i class="fas fa-cloud-upload-alt icon-upload"></i>
+                    <h3>Drag & Drop or Click to Upload</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Supported formats: PDF,
+                        DOCX</p>
+                    <input type="file" id="resume-file" name="resume" accept=".pdf,.docx" style="display: none;">
+                    <p id="file-name" style="margin-top: 1rem; color: var(--accent-green); font-weight: 500;"></p>
+                </div>
+
+                <button type="submit" class="btn-primary" id="analyze-btn">Analyze Resume</button>
+            </form>
+        </div>
+
+        <div id="results-section">
+            <h2 id="analysis-heading" style="text-align: center; margin-bottom: 2rem; color: var(--text-color);"></h2>
+            <div class="result-header">
+                <div class="score-card">
+                    <div class="score-circle" id="score-circle">
+                        <div class="score-inner">0%</div>
+                    </div>
+                    <h3>ATS Match Score</h3>
+                </div>
+            </div>
+
+            <div class="card-bg"
+                style="background: var(--card-bg); padding: 2rem; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1);">
+                <h3 style="margin-bottom: 1.5rem;"><i class="fas fa-exclamation-triangle"
+                        style="color: var(--secondary-color); margin-right: 0.5rem;"></i> Skill Gaps</h3>
+                <div id="missing-skills-container">
+                    <!-- Skills tags inserted here -->
+                </div>
+
+                <h3 style="margin-top: 2.5rem; margin-bottom: 1.5rem;"><i class="fas fa-book-open"
+                        style="color: var(--primary-color); margin-right: 0.5rem;"></i> Learning Resources</h3>
+                <div id="resources-container">
+                    <!-- Resources inserted here -->
+                </div>
+
+                <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                    <button id="back-btn" class="btn-secondary"
+                        style="background: rgba(255,255,255,0.1); color: var(--text-color);">Select Other Role</button>
+                    <button onclick="location.reload()" class="btn-secondary">Upload Another</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>

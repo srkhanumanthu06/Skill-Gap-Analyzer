@@ -1,0 +1,22 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# User Uploads (assuming these shouldn't be tracked)
+uploads/
+
+# OS Specific
+.DS_Store
+Thumbs.db

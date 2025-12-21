@@ -1,0 +1,397 @@
+{
+    "Software Engineer": {
+        "skills": [
+            "Python",
+            "Java",
+            "C++",
+            "JavaScript",
+            "React",
+            "Node.js",
+            "SQL",
+            "Git",
+            "Docker",
+            "AWS",
+            "Data Structures",
+            "Algorithms"
+        ],
+        "keywords": [
+            "developer",
+            "programmer",
+            "coding",
+            "software dev"
+        ]
+    },
+    "Data Scientist": {
+        "skills": [
+            "Python",
+            "R",
+            "SQL",
+            "Machine Learning",
+            "Deep Learning",
+            "Pandas",
+            "NumPy",
+            "Scikit-learn",
+            "TensorFlow",
+            "PyTorch",
+            "Tableau",
+            "Statistics"
+        ],
+        "keywords": [
+            "data analysis",
+            "ai",
+            "artificial intelligence",
+            "ml"
+        ]
+    },
+    "Product Manager": {
+        "skills": [
+            "Product Strategy",
+            "Agile",
+            "Scrum",
+            "User Research",
+            "Data Analysis",
+            "Roadmapping",
+            "Communication",
+            "Leadership",
+            "Jira",
+            "SQL"
+        ],
+        "keywords": [
+            "pm",
+            "product owner",
+            "project management"
+        ]
+    },
+    "Full Stack Developer": {
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Angular",
+            "Vue.js",
+            "Node.js",
+            "Express",
+            "Django",
+            "Flask",
+            "SQL",
+            "MongoDB",
+            "Git"
+        ],
+        "keywords": [
+            "web developer",
+            "frontend",
+            "backend",
+            "fullstack"
+        ]
+    },
+    "DevOps Engineer": {
+        "skills": [
+            "AWS",
+            "Azure",
+            "Docker",
+            "Kubernetes",
+            "Jenkins",
+            "Terraform",
+            "Ansible",
+            "CI/CD",
+            "Linux",
+            "Bash",
+            "Python"
+        ],
+        "keywords": [
+            "sre",
+            "site reliability engineer",
+            "infrastructure",
+            "operations"
+        ]
+    },
+    "Frontend Developer": {
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React",
+            "Vue.js",
+            "Angular",
+            "TypeScript",
+            "Redux",
+            "Webpack",
+            "Responsive Design"
+        ],
+        "keywords": [
+            "ui developer",
+            "web designer",
+            "client-side"
+        ]
+    },
+    "Backend Developer": {
+        "skills": [
+            "Python",
+            "Java",
+            "Node.js",
+            "Go",
+            "Ruby",
+            "SQL",
+            "NoSQL",
+            "API Design",
+            "Microservices",
+            "Docker"
+        ],
+        "keywords": [
+            "server-side",
+            "api developer"
+        ]
+    },
+    "Mobile Developer": {
+        "skills": [
+            "Swift",
+            "Kotlin",
+            "React Native",
+            "Flutter",
+            "iOS",
+            "Android",
+            "Mobile UI Design",
+            "API Integration"
+        ],
+        "keywords": [
+            "app developer",
+            "ios developer",
+            "android developer"
+        ]
+    },
+    "UI/UX Designer": {
+        "skills": [
+            "Figma",
+            "Sketch",
+            "Adobe XD",
+            "User Research",
+            "Prototyping",
+            "Wireframing",
+            "Interaction Design",
+            "HTML",
+            "CSS"
+        ],
+        "keywords": [
+            "product designer",
+            "user interface",
+            "user experience"
+        ]
+    },
+    "Data Analyst": {
+        "skills": [
+            "SQL",
+            "Excel",
+            "Tableau",
+            "Power BI",
+            "Python",
+            "R",
+            "Data Visualization",
+            "Statistics",
+            "Reporting"
+        ],
+        "keywords": [
+            "business analyst",
+            "analytics"
+        ]
+    },
+    "Project Manager": {
+        "skills": [
+            "Project Planning",
+            "Risk Management",
+            "Agile",
+            "Scrum",
+            "Budgeting",
+            "Stakeholder Management",
+            "Jira",
+            "Asana"
+        ],
+        "keywords": [
+            "program manager",
+            "project lead"
+        ]
+    },
+    "Cybersecurity Analyst": {
+        "skills": [
+            "Network Security",
+            "Penetration Testing",
+            "Firewalls",
+            "SIEM",
+            "Incident Response",
+            "Linux",
+            "Python",
+            "Ethical Hacking"
+        ],
+        "keywords": [
+            "infosec",
+            "security engineer",
+            "security consultant"
+        ]
+    },
+    "Cloud Architect": {
+        "skills": [
+            "AWS",
+            "Azure",
+            "Google Cloud",
+            "Cloud Security",
+            "Networking",
+            "Terraform",
+            "Docker",
+            "Kubernetes",
+            "Microservices"
+        ],
+        "keywords": [
+            "solutions architect",
+            "cloud engineer"
+        ]
+    },
+    "Marketing Manager": {
+        "skills": [
+            "SEO",
+            "SEM",
+            "Content Marketing",
+            "Google Analytics",
+            "Social Media Marketing",
+            "Email Marketing",
+            "Copywriting",
+            "CRM"
+        ],
+        "keywords": [
+            "digital marketing",
+            "growth hacker",
+            "brand manager"
+        ]
+    },
+    "Sales Representative": {
+        "skills": [
+            "CRM",
+            "Salesforce",
+            "Lead Generation",
+            "Cold Calling",
+            "Negotiation",
+            "Communication",
+            "Presentation",
+            "Closing"
+        ],
+        "keywords": [
+            "account executive",
+            "business development",
+            "sales associate"
+        ]
+    },
+    "HR Manager": {
+        "skills": [
+            "Recruitment",
+            "Employee Relations",
+            "HRIS",
+            "Labor Laws",
+            "Performance Management",
+            "Onboarding",
+            "Payroll"
+        ],
+        "keywords": [
+            "human resources",
+            "talent acquisition",
+            "people ops"
+        ]
+    },
+    "QA Engineer": {
+        "skills": [
+            "Selenium",
+            "JUnit",
+            "TestNG",
+            "Python",
+            "Java",
+            "Manual Testing",
+            "Automation Testing",
+            "Jira",
+            "SQL"
+        ],
+        "keywords": [
+            "quality assurance",
+            "tester",
+            "sdet"
+        ]
+    },
+    "Business Analyst": {
+        "skills": [
+            "Requirements Gathering",
+            "SQL",
+            "Data Modeling",
+            "Process Improvement",
+            "UML",
+            "Agile",
+            "Tableau",
+            "Communication"
+        ],
+        "keywords": [
+            "ba",
+            "systems analyst"
+        ]
+    },
+    "Network Engineer": {
+        "skills": [
+            "Cisco",
+            "Routing",
+            "Switching",
+            "Firewalls",
+            "VPN",
+            "TCP/IP",
+            "Wireshark",
+            "Network Security"
+        ],
+        "keywords": [
+            "network administrator",
+            "systems engineer"
+        ]
+    },
+    "Machine Learning Engineer": {
+        "skills": [
+            "Python",
+            "TensorFlow",
+            "PyTorch",
+            "Scikit-learn",
+            "Deep Learning",
+            "NLP",
+            "Model Deployment",
+            "Docker",
+            "SQL"
+        ],
+        "keywords": [
+            "ml engineer",
+            "ai engineer"
+        ]
+    },
+    "Blockchain Developer": {
+        "skills": [
+            "Solidity",
+            "Ethereum",
+            "Smart Contracts",
+            "Web3.js",
+            "Cryptography",
+            "Go",
+            "Rust",
+            "Hyperledger"
+        ],
+        "keywords": [
+            "dapp developer",
+            "crypto"
+        ]
+    },
+    "Game Developer": {
+        "skills": [
+            "C++",
+            "C#",
+            "Unity",
+            "Unreal Engine",
+            "3D Math",
+            "Physics Programming",
+            "OpenGL",
+            "DirectX"
+        ],
+        "keywords": [
+            "game programmer",
+            "game play engineer"
+        ]
+    }
+}
