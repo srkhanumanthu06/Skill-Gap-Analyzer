@@ -1,4 +1,4 @@
-# Resume Analyzer
+# Skill Gap Analyzer
 
 A Flask-based web application that analyzes resumes against job descriptions to provide ATS scores, identify skill gaps, and suggest learning resources.
 
