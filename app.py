@@ -3,12 +3,10 @@ import os
 from utils.resume_parser import parse_resume
 from utils.analyzer import calculate_ats_score, find_skill_gaps, get_recommendations, ROLES
 
+import tempfile
+
 app = Flask(__name__)
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max limit
-app.config['UPLOAD_FOLDER'] = 'uploads'
-
-# Ensure upload directory exists
-os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
 
 @app.route('/')
 def index():
@@ -31,7 +29,7 @@ def analyze_resume():
         
     if file and role:
         filename = file.filename
-        filepath = os.path.join(app.config['UPLOAD_FOLDER'], filename)
+        filepath = os.path.join(tempfile.gettempdir(), filename)
         file.save(filepath)
         
         try:
